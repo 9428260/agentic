@@ -1,0 +1,17 @@
+ess:
+  soc_min: 0.10
+  soc_max: 0.90
+  max_charge_kw: 50
+  max_discharge_kw: 50
+
+grid:
+  contract_power_kw: 300
+  reverse_power_limit_kw: 30
+
+economics:
+  min_expected_value_krw: 0
+  uncertainty_haircut_ratio: 0.2
+
+approval:
+  require_human_if_expected_delta_krw_gt: 100000
+  require_human_if_data_quality_below: 0.6

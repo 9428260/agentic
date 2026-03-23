@@ -1,0 +1,6 @@
+{
+  "tariff_type": "tou_rtp_hybrid",
+  "peak_price_krw": 210.0,
+  "offpeak_price_krw": 95.0,
+  "current_period": "mid_peak"
+}

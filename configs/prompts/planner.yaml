@@ -1,0 +1,4 @@
+name: planner
+version: v1
+response_format: json
+strict_schema: true

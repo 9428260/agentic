@@ -1,0 +1,6 @@
+{
+  "dr_active": false,
+  "reward_krw_per_kwh": 0.0,
+  "required_reduction_kw": 0.0,
+  "event_window": null
+}

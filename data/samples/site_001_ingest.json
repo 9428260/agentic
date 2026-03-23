@@ -1,0 +1,67 @@
+{
+  "site": {
+    "site_id": "site_001",
+    "timezone": "Asia/Seoul",
+    "tariff_plan_id": "tou_a",
+    "contract_power_kw": 300,
+    "reverse_power_limit_kw": 30
+  },
+  "assets": [
+    {
+      "asset_id": "ess_01",
+      "site_id": "site_001",
+      "asset_type": "ess",
+      "capacity_kwh": 200,
+      "capacity_kw": 50,
+      "min_soc": 0.1,
+      "max_soc": 0.9,
+      "efficiency": 0.94,
+      "health_score": 0.98
+    }
+  ],
+  "telemetry": [
+    {
+      "timestamp": "2026-03-23T09:00:00+09:00",
+      "site_id": "site_001",
+      "load_kw": 122.4,
+      "pv_kw": 18.1,
+      "ess_soc": 0.42,
+      "ess_charge_kw": 0.0,
+      "ess_discharge_kw": 0.0,
+      "grid_import_kw": 104.3,
+      "grid_export_kw": 0.0,
+      "meter_quality_score": 0.95
+    }
+  ],
+  "forecasts": [
+    {
+      "timestamp": "2026-03-23T11:00:00+09:00",
+      "horizon_slot": 1,
+      "load_forecast_kw": 110.0,
+      "pv_forecast_kw": 135.0,
+      "price_buy_forecast": 95.0,
+      "price_sell_forecast": 30.0,
+      "weather_features": {
+        "cloud_cover": 0.1
+      },
+      "confidence": 0.88
+    },
+    {
+      "timestamp": "2026-03-23T15:00:00+09:00",
+      "horizon_slot": 2,
+      "load_forecast_kw": 150.0,
+      "pv_forecast_kw": 35.0,
+      "price_buy_forecast": 210.0,
+      "price_sell_forecast": 30.0,
+      "weather_features": {
+        "cloud_cover": 0.4
+      },
+      "confidence": 0.84
+    }
+  ],
+  "objective_weights": {
+    "cost": 0.5,
+    "pv_payback": 0.25,
+    "ess_utilization": 0.25
+  }
+}
